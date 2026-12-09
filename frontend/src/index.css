@@ -1,0 +1,12 @@
+html,
+body,
+#root {
+  height: 100%;
+}
+
+/* On a narrow screen the credits of the map would take two lines. */
+@media (max-width: 899px) {
+  .maplibregl-ctrl-attrib-inner {
+    font-size: 10px;
+  }
+}
